@@ -60,5 +60,5 @@ async function register() {
         "Գրանցումը հաջողությամբ կատարված է!";
 
     console.log("Профиль создан!");
-    window.location.href = "Html/login.html";
+    window.location.href = "Html/Login.html";
 }
